@@ -1,9 +1,9 @@
-
 ### Assert method arguments
 
 1) Mockito
 
 2) JMockit
+
 `private static class NewClass extends MockUp<MockSomeClass> {       
 		@Mock(invocations = 1)       
 		private static void methodToMock(final String arg) { 
