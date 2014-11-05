@@ -3,7 +3,7 @@
 I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
 
 * git rebase -i HEAD~4
-* inside file edit
+* inside file edit mark the commits as follows:
 
 (*)
 
