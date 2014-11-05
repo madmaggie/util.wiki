@@ -1,0 +1,17 @@
+
+### Sqash commits
+
+I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
+
+* git rebase -i HEAD~4
+* inside file edit
+
+(*)
+pick ...
+pick ...
+s    ...
+s    ...
+
+The 2 commits marked with s will be squashed.
+
+Comment at (*) is the comment for the entire rebase.
