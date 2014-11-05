@@ -4,17 +4,17 @@
 
 2) JMockit
 
-`private static class NewClass extends MockUp<MockSomeClass> {   
+`private static class NewClass extends MockUp<MockSomeClass> {   `
     
-		@Mock(invocations = 1)      
+		`@Mock(invocations = 1)      `
  
-		private static void methodToMock(final String arg) { 
+		`private static void methodToMock(final String arg) { `
 
-			assertThat(arg, is(equalTo("myValue")));       
+			`assertThat(arg, is(equalTo("myValue")));       `
 
-		}
+		`}`
 
-}`
+`}`
 
 ### Links
 * http://mockito.googlecode.com/svn/branches/1.8.0/javadoc/org/mockito/Mockito.html 
