@@ -2,6 +2,11 @@
 
 1) Mockito
 
+`ArgumentCaptor<Person> argument = ArgumentCaptor.forClass(Person.class);`
+   `verify(mock).doSomething(argument.capture());`
+   `assertEquals("John", argument.getValue().getName());`
+
+
 2) JMockit
 
 `private static class NewClass extends MockUp<MockSomeClass> {   `
