@@ -1,3 +1,22 @@
+### Mock a component
+
+`final ClassName myMockedComponent = new MockUp <ClassName>() {
+
+    @mockit.Mock
+
+    public final ReturnType mockedMethod(final String arg) {
+
+    }
+}.getMockInstance();
+
+final ClassName trueComponent = Deencapsulation.getField(someObject, "classField");
+
+Deencapsulation.setField(someObject, myMockedComponent );
+
+assert someObject
+`
+
+
 ### Assert method arguments
 
 1) Mockito
