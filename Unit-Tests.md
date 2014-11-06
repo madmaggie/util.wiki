@@ -19,7 +19,7 @@
 
 2) Return specific values when component method is called
 
-when(ClassName.methodName(Mockito.any(Map.class), Mockito.anyString())).thenReturn(someOtherMethod()) 
+`when(ClassName.methodName(Mockito.any(Map.class), Mockito.anyString())).thenReturn(someOtherMethod()) `
 
 
 
