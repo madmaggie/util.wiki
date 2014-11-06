@@ -1,6 +1,5 @@
 ### Mock a component
-
-`final ClassName myMockedComponent = new MockUp <ClassName>() {
+`final ClassName myMockedComponent = new MockUp <ClassName>() {`
 
     @mockit.Mock
 
@@ -9,11 +8,11 @@
     }
 }.getMockInstance();
 
-final ClassName trueComponent = Deencapsulation.getField(someObject, "classField");
+`final ClassName trueComponent = Deencapsulation.getField(someObject, "classField");
 
 Deencapsulation.setField(someObject, myMockedComponent );
 
-assert someObject
+assert someObject`
 `
 
 
