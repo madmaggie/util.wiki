@@ -12,7 +12,7 @@
 
 `Deencapsulation.setField(someObject, myMockedComponent );`
 
-`assert someObject`
+`assert someObject
 `
 
 
