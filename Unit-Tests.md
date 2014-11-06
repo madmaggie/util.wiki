@@ -1,6 +1,7 @@
 ### Mock a component
 
 1) Change implementation inside component
+
 `final ClassName myMockedComponent = new MockUp <ClassName>() {`
 
     @mockit.Mock
