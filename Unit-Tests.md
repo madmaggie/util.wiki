@@ -1,4 +1,6 @@
 ### Mock a component
+
+1) Change implementation inside component
 `final ClassName myMockedComponent = new MockUp <ClassName>() {`
 
     @mockit.Mock
@@ -14,6 +16,11 @@
 
 `assert someObject
 `
+
+2) Return specific values when component method is called
+
+when(ClassName.methodName(Mockito.any(Map.class), Mockito.anyString())).thenReturn(someOtherMethod()) 
+
 
 
 ### Assert method arguments
