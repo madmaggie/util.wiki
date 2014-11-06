@@ -6,11 +6,11 @@
     public final ReturnType mockedMethod(final String arg) {
 
     }
-`}.getMockInstance();
+`}.getMockInstance();`
 
-`final ClassName trueComponent = Deencapsulation.getField(someObject, "classField");
+`final ClassName trueComponent = Deencapsulation.getField(someObject, "classField");`
 
-`Deencapsulation.setField(someObject, myMockedComponent );
+`Deencapsulation.setField(someObject, myMockedComponent );`
 
 `assert someObject`
 `
