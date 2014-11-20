@@ -1,7 +1,7 @@
 ### Standard classes can be mocked
  `Map<String, Object> messageMap = mock(Map.class);`
-        `when(messageMap.isEmpty()).thenReturn(false);`
 
+  `when(messageMap.isEmpty()).thenReturn(false);`
 ### Expect an exception
 
 `@Rule `
