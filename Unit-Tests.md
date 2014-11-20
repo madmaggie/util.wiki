@@ -1,3 +1,12 @@
+### Expect an exception
+
+@Rule
+    public ExpectedException thrownException = ExpectedException.none();
+
+    thrownException.expect(LinguaGenerationException.class);
+
+
+
 ### Mock a component
 
 1) Change implementation inside component
