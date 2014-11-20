@@ -1,7 +1,7 @@
 ### Expect an exception
 
-@Rule
-    public ExpectedException thrownException = ExpectedException.none();
+`@Rule `
+  `public ExpectedException thrownException = ExpectedException.none();`
 
     thrownException.expect(LinguaGenerationException.class);
 
