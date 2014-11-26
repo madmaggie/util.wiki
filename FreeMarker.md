@@ -3,8 +3,9 @@
 - objects inside the parent can also be subclassed
 
 ### Operations
-<#if field?has_content>
-<#if field gt 0>
+`<#if field?has_content>`
+
+`<#if field gt 0>`
 
 ### Errors
 1) Field is missing
