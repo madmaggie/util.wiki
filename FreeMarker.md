@@ -1,3 +1,24 @@
+### Configuration
+Spring component initialised with paths should hold the root configuration for all templates
+
+`public Configuration getFreeMarkerConfiguration() {
+        if (!configurationIsInitiated) {
+            freeMarkerConfiguration.setObjectWrapper(ObjectWrapper.BEANS_WRAPPER);
+            try {
+                freeMarkerConfiguration.setDirectoryForTemplateLoading(
+                        new File("path"));
+            } catch (IOException e) {                
+            }
+            try {
+                freeMarkerConfiguration.setSharedVariable("ObjectUsedInTemplates", ourObjRef);
+            } catch (TemplateModelException e) {                
+            }            
+        }
+        return freeMarkerConfiguration;
+    }`
+
+
+
 ### Model
 - object send to freemarker can be subclassed
 - objects inside the parent can also be subclassed
