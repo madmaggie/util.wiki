@@ -54,7 +54,7 @@
             `Validator validator = schema.newValidator();`
             `validator.validate(new StreamSource(new StringReader(xmlString)));`
 
-        `} catch (IOException | SAXException | ParserConfigurationException e) {            `
+        `} catch (IOException | SAXException | ParserConfigurationException e)`
         `}`
         `return document;`
     `}`
