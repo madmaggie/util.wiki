@@ -1,3 +1,24 @@
+### New Feature
+git checkout develop
+git flow feature start myFeature
+git flow feature publish
+...
+git checkout feature/myFeature
+git flow feature finish
+
+### Rebase
+git checkout develop
+git pull
+git checkout feature/myBranch
+git rebase develop
+- resolve conflicts (git add . after conflictes are resolved)
+git push --force origin feature/myFeature
+git flow feature pr
+
+### Stash
+
+### Cherry Pick
+
 ### Sqash commits
 
 I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
