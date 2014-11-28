@@ -11,6 +11,7 @@ git checkout feature/myFeature
 
 git flow feature finish
 
+
 ### Rebase
 
 git checkout develop
@@ -27,6 +28,7 @@ git push --force origin feature/myFeature
 
 git flow feature pr
 
+
 ### Stash
 
 Instead of commiting:
@@ -39,7 +41,17 @@ git checkout something
 
 git stash pop
 
+
 ### Cherry Pick
+
+git checkout feature/myFeature
+
+git log -3 --pretty=oneline
+
+git checkout feature/myNewFeature
+
+git cherry-pick 5964eb8
+
 
 ### Sqash commits
 
