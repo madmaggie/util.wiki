@@ -1,4 +1,4 @@
-### New Feature
+## New Feature
 
 git checkout develop
 
@@ -12,7 +12,7 @@ git checkout feature/myFeature
 git flow feature finish
 
 
-### Rebase
+## Rebase
 
 git checkout develop
 
@@ -28,7 +28,7 @@ git push --force origin feature/myFeature
 
 git flow feature pr
 
-# Unstaged commits
+### Unstaged commits
 
 Assumption: You made changes to the code, but also want the latest changes from develop
 
@@ -40,7 +40,7 @@ Assumption: You made changes to the code, but also want the latest changes from 
 
 4) pop your changes from the stash
 
-### Stash
+## Stash
 
 Instead of commiting:
 
@@ -53,7 +53,7 @@ git checkout something
 git stash pop
 
 
-### Cherry Pick
+## Cherry Pick
 
 git checkout feature/myFeature
 
@@ -64,7 +64,7 @@ git checkout feature/myNewFeature
 git cherry-pick 5964eb8
 
 
-### Sqash commits
+## Sqash commits
 
 I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
 
