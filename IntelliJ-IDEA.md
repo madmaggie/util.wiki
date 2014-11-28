@@ -3,13 +3,13 @@
 Double dot
 
  •Exception watch
+
  •Field has a certain value 
 
-### Refactoring
-- Shift + F6
-
-### Formatting 
-- CTRL + ALT + L
+### Shortcuts
+- Shift + F6: Refactoring
+- CTRL + ALT + L: Formatting
+- CTRL + /: Comment
 
 ### Plugins
 
