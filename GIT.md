@@ -1,21 +1,43 @@
 ### New Feature
-`git checkout develop`
-`git flow feature start myFeature`
-`git flow feature publish`
-`...`
-`git checkout feature/myFeature`
-`git flow feature finish`
+
+git checkout develop
+
+git flow feature start myFeature
+
+git flow feature publish
+...
+
+git checkout feature/myFeature
+
+git flow feature finish
 
 ### Rebase
-`git checkout develop`
-`git pull`
-`git checkout feature/myBranch`
-`git rebase develop`
-`- resolve conflicts (git add . after conflictes are resolved)`
-`git push --force origin feature/myFeature`
-`git flow feature pr`
+
+git checkout develop
+
+git pull
+
+git checkout feature/myBranch
+
+git rebase develop
+
+   - resolve conflicts (git add . after conflictes are resolved)
+
+git push --force origin feature/myFeature
+
+git flow feature pr
 
 ### Stash
+
+Instead of commiting:
+
+git checkout feature/myFeature
+
+git stash
+
+git checkout something
+
+git stash pop
 
 ### Cherry Pick
 
