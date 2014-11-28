@@ -30,7 +30,7 @@ git flow feature pr
 
 ### Unstaged commits
 
-Assumption: You made changes to the code, but also want the latest changes from develop
+Assumption: You made changes to the your branch, you didn't comit these changes. Also changes have been made to develop, and you want your comit to your branch to contain your changes and the changes from develop.
 
 1) stash your changes
 
