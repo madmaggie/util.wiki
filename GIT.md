@@ -28,6 +28,17 @@ git push --force origin feature/myFeature
 
 git flow feature pr
 
+# Unstaged commits
+
+Assumption: You made changes to the code, but also want the latest changes from develop
+
+1) stash your changes
+
+2) pull from develop
+
+3) rebase your branch with changes from develop
+
+4) pop your changes from the stash
 
 ### Stash
 
