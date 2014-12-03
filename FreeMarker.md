@@ -2,7 +2,7 @@
 
 1) One Spring component initialised with paths holds the root configuration for all templates
 
-`public Configuration getFreeMarkerConfiguration() {
+``public Configuration getFreeMarkerConfiguration() {`
 
         if (!configurationIsInitiated) {
 
