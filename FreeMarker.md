@@ -2,9 +2,9 @@
 
 1) One Spring component initialised with paths holds the root configuration for all templates
 
-``public Configuration getFreeMarkerConfiguration() {`
+`public Configuration getFreeMarkerConfiguration() {
 
-        if (!configurationIsInitiated) {
+        `if (!configurationIsInitiated) {
 
             freeMarkerConfiguration.setObjectWrapper(ObjectWrapper.BEANS_WRAPPER);
 
@@ -31,65 +31,66 @@
 
 - to set template:
 
-`Configuration newConfig = rootConfig.getFreeMarkerConfiguration();`
+`Configuration newConfig = rootConfig.getFreeMarkerConfiguration();
 
-`rootConfig.setNumberFormat("0.######");`
+rootConfig.setNumberFormat("0.######");
 
-`newTemplate = fmCfg.getTemplate("newFolder/templateFile.ftl");`
+newTemplate = fmCfg.getTemplate("newFolder/templateFile.ftl");
+
 
 - to parse template call the parse method on the newTemplate
 
-`import org.w3c.dom.Document;`
+`import org.w3c.dom.Document;
 
-`import org.xml.sax.InputSource;`
+import org.xml.sax.InputSource;
 
-`import org.xml.sax.SAXException;`
+import org.xml.sax.SAXException;
 
 `import javax.xml.XMLConstants;`
 
-`import javax.xml.parsers.DocumentBuilder;`
+import javax.xml.parsers.DocumentBuilder;
 
-`import javax.xml.parsers.DocumentBuilderFactory;`
+import javax.xml.parsers.DocumentBuilderFactory;
 
-`import javax.xml.parsers.ParserConfigurationException;`
+import javax.xml.parsers.ParserConfigurationException;
 
-`import javax.xml.transform.stream.StreamSource;`
+import javax.xml.transform.stream.StreamSource;
 
-`import javax.xml.validation.Schema;`
+import javax.xml.validation.Schema;
 
-`import javax.xml.validation.SchemaFactory;`
+import javax.xml.validation.SchemaFactory;
 
-`import javax.xml.validation.Validator;`
+import javax.xml.validation.Validator;`
 
 
-`private static Document validate(final String resultParsedByTemplate, final String schema) {`
+`private static Document validate(final String resultParsedByTemplate, final String schema) {
 
-        `DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();`
+        DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
 
-        `DocumentBuilder builder;`
+        DocumentBuilder builder;
 
-        `Document document;`
+        Document document;
 
-        `try {`
+        try {
 
-            `builder = factory.newDocumentBuilder();`
+            builder = factory.newDocumentBuilder();
 
-            `document = builder.parse(new InputSource(new StringReader(xmlString)));`
+            document = builder.parse(new InputSource(new StringReader(xmlString)));
 
-            `document.setXmlStandalone(true);`
+            document.setXmlStandalone(true);
 
-            `SchemaFactory scFactory = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI);`
+            SchemaFactory scFactory = SchemaFactory.newInstance(XMLConstants.W3C_XML_SCHEMA_NS_URI);
 
-            `Schema schema = scFactory.newSchema(new File(schemaLocation));`
+            Schema schema = scFactory.newSchema(new File(schemaLocation));
 
-            `Validator validator = schema.newValidator();`
+            Validator validator = schema.newValidator();
 
-            `validator.validate(new StreamSource(new StringReader(xmlString)));`
+            validator.validate(new StreamSource(new StringReader(xmlString)));
 
-        `} catch (IOException | SAXException | ParserConfigurationException e)`
-        `}`
-        `return document;`
-    `}`
+         } catch (IOException | SAXException | ParserConfigurationException e)
+        }
+        return document;
+    }`
 
 ### Model
 - object send to freemarker can be subclassed
