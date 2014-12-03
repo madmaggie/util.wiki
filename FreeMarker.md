@@ -4,7 +4,7 @@
 
 `public Configuration getFreeMarkerConfiguration() {
 
-        `if (!configurationIsInitiated) {
+        if (!configurationIsInitiated) {
 
             freeMarkerConfiguration.setObjectWrapper(ObjectWrapper.BEANS_WRAPPER);
 
@@ -35,7 +35,7 @@
 
 rootConfig.setNumberFormat("0.######");
 
-newTemplate = fmCfg.getTemplate("newFolder/templateFile.ftl");
+newTemplate = fmCfg.getTemplate("newFolder/templateFile.ftl");`
 
 
 - to parse template call the parse method on the newTemplate
@@ -46,7 +46,7 @@ import org.xml.sax.InputSource;
 
 import org.xml.sax.SAXException;
 
-`import javax.xml.XMLConstants;`
+import javax.xml.XMLConstants;
 
 import javax.xml.parsers.DocumentBuilder;
 
