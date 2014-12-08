@@ -38,6 +38,8 @@ Java
 @Autowired
     private static SimpleApp app;
 
+//  private static com.util.SimpleApp app = new com.util.SimpleApp("C:\\UBS\\Dev\\Tools\\Spark\\README.md");
+
  public static void getScalaMap() {
         List mapFromScala = Arrays.asList(app.scalaDemoReturnMap());
         System.out.println("Number of letter A: " + mapFromScala.get(0));
