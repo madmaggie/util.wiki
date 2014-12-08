@@ -21,7 +21,7 @@ http://repo.spring.io/libs-milestone/org/springframework/scala/spring-scala/1.0.
 
 
 ### Questions
-        - How to handle the data inside an RDD?
+       - How to handle the data inside an RDD?
 		-> structure of an RDD
 		-> Nu stiu sa ajung la datele din RDD-ul de Java, RDD-ul avand sigur date
 	- What are lambda expressions?
