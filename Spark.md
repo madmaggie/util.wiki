@@ -1,20 +1,53 @@
 # Example
-`object SimpleApp {`
-  `def main(args: Array[String]) {`
 
+`@Component
+`class SimpleApp @Autowired() (@Value("${fileFolder}") @field var myTextFile: String) {`
+
+  `//(@BeanProperty var myTextFile: String) {`
+
+  `def initContext(): SparkContext = {`
     `val conf = new SparkConf().setMaster("local").setAppName("My App")`
-    `val sc = new SparkContext(conf)`
+    `new SparkContext(conf)`
+  `}`
 
-    `val myTextFile = "C:\\UBS\\Dev\\Tools\\Spark\\README.md"`
+  `def scalaDemoReturnMap(): Array[(Int, Long)] = {`
+    `val sc = initContext()`
     `val logData = sc.textFile(myTextFile, 2).cache()`
-
     `val numAs = logData.filter(line => line.contains("a")).count()`
     `val numBs = logData.filter(line => line.contains("b")).count()`
 
-    `println("Lines with a: %s, Lines with b: %s".format(numAs, numBs))`
+    `sc.parallelize(List[Long](numAs, numBs)).collect().map(line => (1, line))`
+  `}`
+
+  `def  scalaDemoReturnRDD() : RDD[Long] = {`
+    `val sc = initContext()`
+    `val logData = sc.textFile(myTextFile, 2).cache()`
+    `val numAs = logData.filter(line => line.contains("a")).count()`
+    `val numBs = logData.filter(line => line.contains("b")).count()`
+
+    `sc.parallelize(List(numAs, numBs))`
+  `}`
+
+  `def  scalaDemoReturnTrait() : Returnable = {`
+    `val testReturn : Returnable = new CustomReturnType`
+    `testReturn`
   `}`
 `}`
 
+Java
+@Autowired
+    private static SimpleApp app;
+
+ public static void getScalaMap() {
+        List mapFromScala = Arrays.asList(app.scalaDemoReturnMap());
+        System.out.println("Number of letter A: " + mapFromScala.get(0));
+        System.out.println("Number of letter B: " + mapFromScala.get(1));
+    }
+
+    public static void getScalaRDD() {
+        JavaRDD<Object> rddFromScala = app.scalaDemoReturnRDD().toJavaRDD();
+        System.out.println("Entire RDD: " + rddFromScala);
+    }
 
  `<pluginRepositories>`
         `<pluginRepository>`
@@ -83,3 +116,40 @@
 http://www.hackandpaint.net/2014/06/spark-streaming-hello-world-in-intellij.html
 
 https://whatiscomingtomyhead.wordpress.com/2011/10/31/scala-maven-pom-example/
+http://stackoverflow.com/questions/13123714/scala-spring-value-in-constructor-body
+	http://chariotsolutions.com/blog/post/converting-java-spring-to-scala/
+	https://www.safaribooksonline.com/library/view/learning-spark/9781449359034/ch04.html
+	http://comments.gmane.org/gmane.comp.lang.scala.spark.user/229
+	http://stackoverflow.com/questions/26351382/how-to-convert-scala-rdd-to-map
+	http://refcardz.dzone.com/refcardz/apache-spark
+	
+	http://nexus.burn.ubs.net/nexus/#view-repositories
+	http://repo.spring.io/libs-milestone/org/springframework/scala/spring-scala/1.0.0.M2/
+
+
+### Questions
+- How to handle the data inside an RDD?
+		-> structure of an RDD
+		-> Nu stiu sa ajung la datele din RDD-ul de Java, RDD-ul avand sigur date
+	- What are lambda expressions?
+
+### Reading
+	Map Reduce
+		Map Reduce is a software framework:
+			- allwos writing of programs that can process 
+				-> massive amonunts of unstrucutred data
+				-> in parallel
+				-> across distributed processors
+	
+	RDD
+		An RDD in Spark is a distributed collection of objects.
+			- Each RDD is split on mutiple partitions that can be computed on different nodes of the cluster.
+			- They can contain any type of objects.
+		
+		RDD Creation
+			1) loading an external dataset
+			2) distributing a collection of objects in their driver program
+	
+	Traits
+		They are similar to Java Interfaces, only Scala allows trats to be partially implemented.
+		Used to define object types by specifing the signature of the supported methods.
