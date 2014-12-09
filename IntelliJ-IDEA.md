@@ -1,4 +1,10 @@
 
+## Customize
+
+Project Settings - Code Style - Wrapping and Braces - Keep when reformatting 
+			-> Line breaks 
+			-> wrap if long pt linii lungi
+
 ### Debug
 Double dot
 
