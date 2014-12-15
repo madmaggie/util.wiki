@@ -1,13 +1,19 @@
-# Homework1
+## Homework1
 
-# Homework2
+### Pascal’s Triangle
 
-# Homework3
+### Parentheses Balancing
 
-# Homework4
+### Counting Change
 
-# Homework5
+## Homework2
 
-# Homework6
+## Homework3
 
-# Homework7
+## Homework4
+
+## Homework5
+
+## Homework6
+
+## Homework7
