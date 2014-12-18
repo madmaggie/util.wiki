@@ -5,67 +5,79 @@
 `@Component
 class PascalTriangle {
 
-  def addColumn(c: Integer) : Integer = {
+  def pascal(r: Integer, c: Integer) : Integer = {
+    if ((r == 0) || (r == c))  return 1
     if (c == 0) return 1
-    else c + addColumn(c-1)
-  }
 
-  def addRow(r: Integer) : Integer = {
-    if (r == 0) return 1
-    if (r == 1) return 1
-    else r + addRow(r-1)
-  }
-
-  def pascal(c: Integer, r: Integer) : Integer = {
-    addColumn(c-1) * addRow(r-1)
+    pascal((r-1), (c-1)) + pascal(r, (c-1))
   }
 }`
 
 `@Test
     public void testPascalTriangle() {
         assertEquals(1, triangle.pascal(0, 2).intValue());
-        assertEquals(2, triangle.pascal(1, 1).intValue());
+        assertEquals(2, triangle.pascal(1, 2).intValue());
         assertEquals(3, triangle.pascal(1, 3).intValue());
+        assertEquals(4, triangle.pascal(1, 4).intValue());
+        assertEquals(6, triangle.pascal(2, 4).intValue());
     }`
 
 ### Parentheses Balancing
-`class Balance {
+`@Component
+class Balance {
 
-  var endIndex : Integer = 0;
+  def countApperances (input : List[Char]) : Boolean = {
+    def checkChar(inputList: List[Char], count : Integer, charToSearch : Character): Integer = {
+      var changeCount = count
 
-  def checkClosingBracket(input: List[Char], index : Integer): Integer = {
-    if (input.isEmpty == false) {
-      var reversedList: List[Char] = input.reverse
+      if (inputList.isEmpty == true)  return changeCount
 
-      var temp1: Char = reversedList.drop(index).head
-      if (reversedList.drop(index).head != ')')
-        checkClosingBracket(reversedList.tail.reverse, index + 1)
+      if (inputList.head == charToSearch)
+        changeCount = changeCount + 1
+      checkChar(inputList.tail, changeCount, charToSearch)
     }
-    return index
+
+    if ( checkChar(input, 0, '(') == checkChar(input, 0, ')')) return true
+    false
   }
 
-  def balance (input : List[Char]) : Boolean = {
 
-    if (input.isEmpty)  return true
+  def checkClosingBracket(input: List[Char], count : Integer): Integer = {
+    if (input.isEmpty == true)  return count
+
+    if (input.head == ')')
+      balance(input.tail, count + 1)
+
+    checkClosingBracket(input.tail, count + 1)
+  }
+
+
+  def balance (input : List[Char], count : Integer) : Boolean = {
+    var newCount : Integer = count
+
+    if (input.isEmpty == true) {
+      if (count % 2 != 0) return false
+      return true
+    }
 
     if (input.head == '(')
-      endIndex = checkClosingBracket(input, endIndex)
+      newCount = checkClosingBracket(input.tail, count + 1)
 
-    else
-      if (input.head == ')') return false
 
-    balance(input.tail)
+    if (newCount % 2 != 0) return false
+    balance(input.tail, newCount)
   }
 
+
   def callBalance (list : String) = {
-    balance(list.toList)
+    balance(list.toList, 0)
   }
 }`
 
 `@Test
-    public void testBalance() {
-     //   assertEquals(false, parenthesis.callBalance("a(b))"));
-        assertEquals(true, parenthesis.callBalance("a((b))"));
+    assertEquals(true, parenthesis.callBalance("a((b))"));
+//        assertEquals(false, parenthesis.callBalance("a(b()"));
+//        assertEquals(false, parenthesis.callBalance("ab())"));
     }`
 
 
