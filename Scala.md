@@ -64,6 +64,31 @@
 
 
 ### Counting Change
+`@Component`
+`class CoinChange {`
+
+  `def countChange(money: Int, coins: List[Int]): Int = {`
+
+    `if(money == 0)`
+      `1`
+
+    `else if(money > 0 && !coins.isEmpty)`
+      `countChange(money - coins.head, coins) + countChange(money, coins.tail)`
+
+    `else`
+      `0`
+  `}`
+
+  `def testCountChange () : Integer = {`
+    `return countChange(15, List(1, 6, 7) )`
+  `}`
+`}`
+
+`System.out.println(coins.testCountChange());`
+
+
+
+
 
 ## Homework2
 
