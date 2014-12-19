@@ -35,7 +35,6 @@
   }
 
   def balanceNew(chars: List[Char]): Boolean = {
-    @tailrec
     def balanceExtra(chars: List[Char], countOpen: Int): Boolean = {
       if (chars.isEmpty) return  (countOpen == 0)
 
@@ -50,6 +49,10 @@
       balanceExtra(chars.tail, countOpen)
     }
     balanceExtra(chars, 0)
+  }
+
+  def callBalance (list : String) = {
+    balanceNew(list.toList)
   }`
 
 `@Test
