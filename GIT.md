@@ -1,3 +1,17 @@
+## Delete local branch and re-checkout remote branch
+git checkout develop
+   - if you cannot (ex: error your local changes will be overriden by checkout, please commit )
+    git reset --hard
+git pull
+git branch 
+   - shows all features so you can copy-paste feature/currentFeature
+git branch -D feature/currentFeature
+   - says deleted branch feature/currentFeature (it deleted the local copy)
+git checkout feature/currentFeature 
+   - checkout remote branch again
+git pull
+   - should say "already up to date"
+
 ## New Feature
 
 git checkout develop
