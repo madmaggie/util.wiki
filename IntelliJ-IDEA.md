@@ -16,6 +16,7 @@ Double dot
 - Shift + F6: Refactoring
 - CTRL + ALT + L: Formatting
 - CTRL + /: Comment
+- CTRL + click on method => goes to where method is defined
 
 ### Plugins
 
