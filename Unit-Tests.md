@@ -13,7 +13,7 @@
 
 ### Mock a component
 
-1) Change implementation inside component
+1) Using JMockit
 
 a) `final ClassName myMockedComponent = new MockUp <ClassName>() {`
 
@@ -44,19 +44,22 @@ b) private static final class RealClassMock extends MockUp<RealClass> {
 
 Usage
 
+The effect will be that instance will behave like a mock:
+
 RealClassMock mock = new RealClassMock ();
 
 RealClass instance = Deencapsulation.newInstance(RealClass.class);
 
 Deencapsulation.setField(instance, "someField", someFieldReferance);
 
-Effect will be that instance will behave like a mock
 
+2) Using Mockito
 
-2) Return specific values when component method is called
+You will return specific values when component method is called.
+
+More issues with static methods / fields and private method / fields
 
 `when(ClassName.methodName(Mockito.any(Map.class), Mockito.anyString())).thenReturn(someOtherMethod()) `
-
 
 
 ### Assert method arguments
