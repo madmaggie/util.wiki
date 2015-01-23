@@ -15,7 +15,7 @@
 
 1) Change implementation inside component
 
-`final ClassName myMockedComponent = new MockUp <ClassName>() {`
+a) `final ClassName myMockedComponent = new MockUp <ClassName>() {`
 
     @mockit.Mock
 
@@ -24,12 +24,34 @@
     }
 `}.getMockInstance();`
 
+Usage:
+
 `final ClassName trueComponent = Deencapsulation.getField(someObject, "classField");`
 
 `Deencapsulation.setField(someObject, myMockedComponent );`
 
 `assert someObject
 `
+
+b) private static final class RealClassMock extends MockUp<RealClass> {
+
+    @mockit.Mock
+
+    public final ReturnType mockedMethod(final String arg) {
+
+    }
+}
+
+Usage
+
+RealClassMock mock = new RealClassMock ();
+
+RealClass instance = Deencapsulation.newInstance(RealClass.class);
+
+Deencapsulation.setField(instance, "someField", someFieldReferance);
+
+Effect will be that instance will behave like a mock
+
 
 2) Return specific values when component method is called
 
