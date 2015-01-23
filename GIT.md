@@ -1,3 +1,33 @@
+## Commit to develop while working on branch
+While working on branch newBranch with files A1:n which are not commited on newBranch you need to modify file B in develop
+
+git stash
+
+git checkout develop
+
+git pull   
+
+modify B class
+
+run tests for B from IDEA and cmd line 
+    - mvn clean package
+    - mvn clean test -Dtest=com.package.for.B
+
+git add src
+
+git commit & git push
+
+git checkout -
+
+git stash pop
+
+## Delete remote branch
+git checkout feature/finishedFeature
+
+git flow feature finish
+
+
+
 ## Delete local branch and re-checkout remote branch
 git checkout develop
    - if you cannot (ex: error your local changes will be overriden by checkout, please commit )
