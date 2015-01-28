@@ -1,12 +1,24 @@
-## Manual add to pom file
+
+### Packaging
+From project root folder
+* mvn clean compile
+* mvn clean test
+* mvn clean package -DskipTests=true
+
+> Now the jar file should be generated in the target folder
+
+From target folder
+* java -jar jarName.jar [-x params]
+
+Check logs
+> Logs are also found in target folder
+
+### Manual add to pom file
 
 Jar cannot be imported through maven (local jar)
   - adding it to libray through ide is not enough:
 
 mvn install:install-file -Dfile=<path-to-file> -DgroupId=<group-id> -DartifactId=<artifact-id> -Dversion=<version> -Dpackaging=<packaging>
 
-
-
-
-# Links
+### Links
 http://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html
