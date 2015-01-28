@@ -17,6 +17,7 @@ Double dot
 - CTRL + ALT + L: Formatting
 - CTRL + /: Comment
 - CTRL + click on method / class => goes to where method / class is defined
+- sout + tab => System.out.println();
 
 ### Plugins
 
