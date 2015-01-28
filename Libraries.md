@@ -1,3 +1,8 @@
+
+### File Handling
+
+DigestUtils.md5Hex(data)
+
 ### CLI Handling
 
 - Apache Commons 
