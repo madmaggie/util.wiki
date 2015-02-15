@@ -1,3 +1,29 @@
+### Tuples
+`final val doSth = (input:RDD[SomeObjType], myType: String) => {`
+   `input.map(entity => SomeClass.someMethod(entity, myType))`
+    `//map.flatMap(l => l.split(LINE_SEPARATOR))`
+`}`
+
+### Sorting & converting
+`def listMapToString(mapList: mutable.MutableList[Map[String, String]]): String = {`
+      `val sb: StringBuilder = new StringBuilder`
+      `val lineEnd: String = "\r\n"`
+
+      `for (map: Map[String, String] <- mapList) {`
+        `map.toList.sortWith(_._1 < _._1)`
+        `for (tuple <- map.toList) {`
+          `sb.append(tuple _1)`
+          `sb.append(tuple _2)`
+          `sb.append(lineEnd)`
+        `}`
+        `sb.append(lineEnd)`
+      `}`
+      `sb.toString()`
+    `}`
+
+### Move elements to a list
+rootElement.listOfObjects.foreach(obj => generatedList += obj.getSomeMap().toMap)
+
 ## Homework1
 
 ### Parentheses Balancing
