@@ -1,4 +1,6 @@
 
+### Search in workspace
+grep -rIl "pattern/name" src
 
 ### Regex for EditPad
 
