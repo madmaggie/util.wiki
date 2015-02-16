@@ -1,3 +1,4 @@
+
 ### Tuples
 `final val doSth = (input:RDD[SomeObjType], myType: String) => {`
    `input.map(entity => SomeClass.someMethod(entity, myType))`
