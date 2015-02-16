@@ -1,3 +1,6 @@
+## Search for author
+git log -3 folderPathFromSrc/filename.ext
+
 ## Commit to develop while working on branch
 While working on branch newBranch with files A1:n which are not commited on newBranch you need to modify file B in develop
 
