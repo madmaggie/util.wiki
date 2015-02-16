@@ -1,6 +1,11 @@
+### Converting to Json
+`for (Map.Entry<String, List<Object>> entry : contents.entrySet()) {`
+            `List<Object> values = entry.getValue();`
+            `String json = Boon.toPrettyJson(values);`
+
 ### File Handling
 
-### ## Output large collection to file
+- Output large collection to file
 
 `	public void printObjects(List<ObjType> myObjTypeList) throws IOException{
 
@@ -26,7 +31,7 @@
         `out.close();`
     }`
 
-## ### Checksum
+### Checksum
 
 DigestUtils.md5Hex(data)
 
