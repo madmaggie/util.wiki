@@ -1,8 +1,11 @@
 ### List Traversal
-collection.foreach {
-   element =>
-	val tupleObtained = getSomething(element)-        
-	if (tuple._2.isEmpty)
+`collection.foreach {`
+
+   `element =>`
+
+	`val tupleObtained = getSomething(element)`
+        
+	`if (tuple._2.isEmpty)`
 
 
 
