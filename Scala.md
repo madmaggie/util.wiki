@@ -1,3 +1,11 @@
+### List Traversal
+collection.foreach {
+   element =>
+	val tupleObtained = getSomething(element)-        
+	if (tuple._2.isEmpty)
+
+
+
 
 ### Tuples
 `final val doSth = (input:RDD[SomeObjType], myType: String) => {`
