@@ -143,3 +143,8 @@ s    ...
 The 2 commits marked with s will be squashed.
 
 Comment at (*) is the comment for the entire rebase.
+
+
+### Links
+
+https://www.playframework.com/documentation/2.3.4/WorkingWithGit
