@@ -78,7 +78,14 @@ git rebase develop
 
 git push --force origin feature/myFeature
 
+### Pull requests
+
 git flow feature pr
+    - add comment in VI with Jira no.
+
+git commit --amend -m "New Comment"
+
+git push --force origin feature/myFeature
 
 ### Unstaged commits
 
