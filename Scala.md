@@ -1,3 +1,9 @@
+### Adding to List
+
+val generatedList = new mutable.TreeSet[Map[String, String]]()(new CompareByColumn("ubsIndicativeTypeId"))
+    linguaData.linguaObjects.foreach(obj => generatedList += obj.getFieldsAndValuesMap.toMap)
+
+
 ### List Traversal
 `collection.foreach {`
 
