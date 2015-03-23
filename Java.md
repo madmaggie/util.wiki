@@ -44,6 +44,34 @@ DigestUtils.md5Hex(data)
 
 Links
 
+`final Options opts = new Options();
+        final OptionGroup mutualExclusive = new OptionGroup();
+
+        final Option helpOption = new Option("h", "help", false, "Shows this message");
+        mutualExclusive.addOption(helpOption);
+        final Option daemonOption = new Option("d", "daemon", false, "Start in daemon mode");
+        mutualExclusive.addOption(daemonOption);
+        final Option regionOption = new Option("g", "region", true, "Region to generate for");
+        mutualExclusive.addOption(regionOption);
+        opts.addOptionGroup(mutualExclusive);
+        regionOption.setArgName("region");
+
+        opts.addOption("a", "asat", true, "\"As at\" time");
+        opts.addOption("r", "revision", true, "Revision time");
+        opts.addOption("c", "context", true, "The cache context used");
+        opts.addOption("t", "type", true, "Run type");
+        opts.addOption("xhd", "extract-hydra-data", false, "Generate Hydra report");
+        opts.addOption("lhd", "load-hydra-data", false, "Load Hydra report into cache");
+
+        opts.getOption("a").setArgName("datetime");
+        opts.getOption("r").setArgName("datetime");
+        opts.getOption("c").setArgName("name");
+        opts.getOption("t").setArgName("type");
+
+        return opts;`
+
+
+
 * http://commons.apache.org/
 * http://stackoverflow.com/questions/11741625/apache-commons-cli-ordering-help-options
 * http://stackoverflow.com/questions/2421760/regarding-java-command-line-arguments
