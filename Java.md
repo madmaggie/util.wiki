@@ -72,6 +72,40 @@ Links
 
 
 
+`try {
+            logger.debug("Args: {}", Arrays.toString(args));
+            cliOptions = buildOptions();
+            CommandLine line = new BasicParser().parse(cliOptions, args);
+            logger.debug("Parsed CLI: {}", Arrays.toString(line.getOptions()));
+
+            // show help by default, when requested or when both daemon and on-demand is requested at the same time
+            // (safer than assuming one or the other)
+            if (args.length == 0 || line.hasOption('h') || (line.hasOption('d') && line.hasOption('g'))) {
+                printHelp();
+            } else if (line.hasOption('d')) {
+                runInDaemonMode();
+            } else {
+                if (line.hasOption('g')) {
+                    String region = line.getOptionValue('g');
+                    String context = line.getOptionValue('c');
+                    String asAtStr = line.getOptionValue('a');
+                    String revisionStr = line.getOptionValue('r');
+                    String runType = line.getOptionValue('t');
+                    boolean extractFromHydra = line.hasOption("xhd");
+                    boolean loadFromHydra = line.hasOption("lhd");
+                    logger.debug("g=[{}], c=[{}], a=[{}], r=[{}], t=[{}], xhd={}, lhd={}", region, context, asAtStr,
+                            revisionStr, runType, extractFromHydra, loadFromHydra);
+                    runOnDemand(region, context, asAtStr, revisionStr, runType, extractFromHydra, loadFromHydra);
+                } else {
+                    exitWithError("Region parameter not specified");
+                }
+            }
+        } catch (ParseException pe) {
+            exitWithError("Error reading command line: " + pe.getMessage());
+        } finally {
+            FaultRepository.getInstance().shutdown();
+        }`
+
 * http://commons.apache.org/
 * http://stackoverflow.com/questions/11741625/apache-commons-cli-ordering-help-options
 * http://stackoverflow.com/questions/2421760/regarding-java-command-line-arguments
