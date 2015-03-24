@@ -1,3 +1,6 @@
+
+http://www.scala-lang.org/old/sites/default/files/images/classhierarchy.img_assist_custom.png
+
 ### Adding to List
 
 val generatedList = new mutable.TreeSet[Map[String, String]]()(new CompareByColumn("ubsIndicativeTypeId"))
