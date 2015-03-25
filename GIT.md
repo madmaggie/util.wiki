@@ -76,6 +76,8 @@ git rebase develop
 
    - resolve conflicts (git add . after conflictes are resolved)
 
+   - git rebase --continue 
+
 git push --force origin feature/myFeature
 
 ### Pull requests
