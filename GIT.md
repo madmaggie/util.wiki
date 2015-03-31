@@ -64,6 +64,14 @@ git checkout feature/myFeature
 git flow feature finish
 
 
+## Renaming files & removing
+
+git status (double click on deleted)
+
+git rm (right click paste) (right click paste)
+   
+   - more then one file per command is accepted
+
 ## Rebase
 
 git checkout develop
