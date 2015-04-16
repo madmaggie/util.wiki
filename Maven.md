@@ -6,6 +6,7 @@ From project root folder
 * mvn clean install package -DskipTests[=true]
 
 > Now the jar file should be generated in the target folder
+- explorer & cmd must not point to target, otherwise it will not clean it
 
 From target folder
 * java -jar jarName.jar [-x params]
