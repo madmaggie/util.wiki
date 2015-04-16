@@ -23,6 +23,14 @@ Double dot
 
 - CTRL + click on method / class => goes to where method / class is defined
 
+- CTRL + Shift + insert => smart paste
+
+- CTRL + Shift + Alt + T  => Refactor
+
+- CTRL + Shift + Alt + down arrow  => Move selected
+
+- CTRL + w  => smart select
+
 - sout + tab => System.out.println();
 
 ### Plugins
