@@ -1,13 +1,22 @@
 
+### Hierarchy
 http://www.scala-lang.org/old/sites/default/files/images/classhierarchy.img_assist_custom.png
 
-### Adding to List
+### Strings
+
+val paramFamilyType = lookUpMethod(id.split('|').head, "lookUpKey", lookUpMap)
+val join_strings = ("First" :: second :: Nil).filter{_.nonEmpty}.mkString("_")
+
+
+### [List] - adding
 
 val generatedList = new mutable.TreeSet[Map[String, String]]()(new CompareByColumn("ubsIndicativeTypeId"))
     linguaData.linguaObjects.foreach(obj => generatedList += obj.getFieldsAndValuesMap.toMap)
 
+rootElement.listOfObjects.foreach(obj => generatedList += obj.getSomeMap().toMap)
 
-### List Traversal
+
+### [List] - traversal
 `collection.foreach {`
 
    `element =>`
@@ -17,9 +26,7 @@ val generatedList = new mutable.TreeSet[Map[String, String]]()(new CompareByColu
 	`if (tuple._2.isEmpty)`
 
 
-
-
-### Tuples
+### [Tuples]
 `final val doSth = (input:RDD[SomeObjType], myType: String) => {`
    `input.map(entity => SomeClass.someMethod(entity, myType))`
     `//map.flatMap(l => l.split(LINE_SEPARATOR))`
@@ -42,8 +49,6 @@ val generatedList = new mutable.TreeSet[Map[String, String]]()(new CompareByColu
       `sb.toString()`
     `}`
 
-### Move elements to a list
-rootElement.listOfObjects.foreach(obj => generatedList += obj.getSomeMap().toMap)
 
 ## Homework1
 
