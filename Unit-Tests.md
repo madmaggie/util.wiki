@@ -1,3 +1,12 @@
+### Deencapsulation
+
+- Time consuming, uses reflection => only use when really necesary
+  
+  If not: create object every time or use a functon with object params that change
+
+- Deencapsulation.setField(linguaPosObject, "id", "")
+
+
 ### Standard classes can be mocked
  `Map<String, Object> messageMap = mock(Map.class);`
 
