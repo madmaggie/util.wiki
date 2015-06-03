@@ -1,3 +1,25 @@
+### Temporary Folder
+@Rule
+  implicit val parquetFolder: TemporaryFolder = new TemporaryFolder()
+
+before {
+    parquetFolder.create()
+  }
+
+trait TempFolderUtil {
+
+  def addTempFolderToContext(path: String, linguaContext: LinguaContext): LinguaContext = {
+    Deencapsulation.setField(linguaContext, "databaseFolder", path.toString)
+    linguaContext
+  }
+
+  def addTempFolderToBroadcastContext(path: String, linguaContext: LinguaContext): Broadcast[LinguaContext] = {
+    val broadcastContext = SparkContextForStdout.context.broadcast(addTempFolderToContext(path, linguaContext))
+    broadcastContext
+  }
+}
+
+
 ### Deencapsulation
 
 - Time consuming, uses reflection => only use when really necesary
