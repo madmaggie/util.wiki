@@ -40,6 +40,7 @@ trait TempFolderUtil {
 
     thrownException.expect(LinguaGenerationException.class);
 
+    intercept[NullPointerException] { }
 
 
 ### Mock a component
