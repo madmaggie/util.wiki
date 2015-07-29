@@ -1,3 +1,39 @@
+### ???
+val marketDataRVO: CodeListRVO = codeList.getAllValues
+
+
+          val listOfNames = marketDataRVO.getFieldNames
+
+
+          var myMap: Map[String, String]  =  Map() //Map()
+          listOfNames.foreach{
+            name =>
+              myMap.add(name -> name.toLowerCase)
+          } 
+
+
+//          val myMap = listOfNames.map(name  => (name, name.toLowerCase))
+
+          val keyName = coderefMapping.get(codeListName).get._1.toLowerCase()
+          val valueName = coderefMapping.get(codeListName).get._2.toLowerCase()
+
+          var keys : List[String] = List()
+          var values : List[String] = List()
+
+          if (listOfNames.contains(keyName) && listOfNames.contains(valueName) ) {
+            val index = listOfNames.indexOf(keyName)
+            keys.++(listOfNames.get(index))
+            values.++(marketDataRVO.getFieldValues(myMap.getOrElse(keyName, "")))
+          }
+
+          //val values: List[String] = marketDataRVO.getFieldValues(valueName).toList
+
+          val dataMap = getDataMap(dataContainer, codeListName)
+          keys.zip(values).toMap.foreach(mapEntry => dataMap += mapEntry)
+          processedCodeListNames += codeListName
+        }
+
+
 
 ### Hierarchy
 http://www.scala-lang.org/old/sites/default/files/images/classhierarchy.img_assist_custom.png
