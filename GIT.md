@@ -154,6 +154,14 @@ The 2 commits marked with s will be squashed.
 
 Comment at (*) is the comment for the entire rebase.
 
+### Cygwin Setup (for Gitflow)
+Make sure to select the openssh package to be able to clone git repositories using SSH, git, git-gui, gitk, util-linux and curl for working with git flow; select xinit as well since it's required by gitk and git gui
+Configure X Server by running these commands: echo "export DISPLAY=:0.0" >>~/.profile (sets the DISPLAY environment variable and saves it in the user profile), echo "startxwin >/dev/null 2>&1 &" >>~/.profile (starts the X server and saves the command in the user profile) and touch ~/.startxwinrc (prevents a separate window from spawning)
+Rebase cygwin's DLLs: close all cygwin processes, run ash.exe (e.g. C:\UBS\DEV\cygwin\bin\ash.exe), execute the command /usr/bin/rebaseall -v; this step is required to solve forking issues
+Follow the instructions from https://help.github.com/articles/generating-ssh-keys/ to create/configure private/public key.
+Copy the private/public keys to the folder .ssh located in the subfolder home of your cygwin installation (e.g. /home/doej/.ssh where /home could be located on disk on C:\UBS\DEV\cygwin\home)
+Restrict access to your SSH keys (e.g. chmod 600 /home/doej/.ssh/id_rsa.pub and chmod 600 /home/doej/.ssh/id_rsa - replace doej with your username, e.g. braunc)
+
 
 ### Links
 
