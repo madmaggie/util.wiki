@@ -1,4 +1,4 @@
-### list aggr
+### Immutable list optimisation
 sequence.map {
       tuple => {
         val marketData: MarketData = tuple._2
