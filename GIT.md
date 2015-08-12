@@ -156,14 +156,14 @@ Comment at (*) is the comment for the entire rebase.
 
 ### GitFlow install
 
-Install Cygwin
+Install Cygwin (see bellow)
 
 Issue the command ./gitflow/contrib/gitflow-installer.sh (if the command fails with an error message containing \r run dos2unix.exe ./gitflow/contrib/gitflow-installer.sh and try again)
 
 
 Test gitflow by executing the command: git flow init. Gitflow should start a cli wizard to configure the name of the main branches in the repo. In case you get the error "$'\r': command not found" when running git flow init, you should run dos2unix.exe * on all files in bd-devtools/gitflow, then run ./gitflow/contrib/gitflow-installer.sh again. Now git flow init shoud work.
 
-### Cygwin Setup (for Gitflow)
+### Cygwin Setup
 
 Make sure to select the openssh package to be able to clone git repositories using SSH, git, git-gui, gitk, util-linux and curl for working with git flow; select xinit as well since it's required by gitk and git gui
 
