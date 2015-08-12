@@ -1,3 +1,14 @@
+### list aggr
+sequence.map {
+      tuple => {
+        val marketData: MarketData = tuple._2
+        fundsDetailsList += getFundsDetails(marketData, linguaContext.geLinguaConstantsMap)
+      }
+    }
+    val fundList = sequence.map{tuple => val marketData: MarketData = tuple._2
+      getFundsDetails(marketData, linguaContext.geLinguaConstantsMap)}
+
+
 ### ???
 val marketDataRVO: CodeListRVO = codeList.getAllValues
 
