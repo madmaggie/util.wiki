@@ -122,6 +122,9 @@ git checkout something
 git stash pop
 
 
+## Remove the last comit
+git reset --hard HEAD^
+
 ## Cherry Pick
 
 git checkout feature/myFeature
@@ -184,3 +187,5 @@ Restrict access to your SSH keys (e.g. chmod 600 /home/doej/.ssh/id_rsa.pub and 
 ### Links
 
 https://www.playframework.com/documentation/2.3.4/WorkingWithGit
+
+http://sethrobertson.github.io/GitFixUm/fixup.html#discard_all_unpushed
