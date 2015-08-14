@@ -1,4 +1,7 @@
 
+### Open/search in file 
+https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/4/html/Step_by_Step_Guide/s1-viewingtext-terminal.html
+
 https://github.com/dimitar9/apache_spark_answers/blob/master/lab2.py
 
 
