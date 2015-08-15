@@ -10,7 +10,11 @@ sequence.map {
 
 
 ### ???
-val marketDataRVO: CodeListRVO = codeList.getAllValues
+1) sth.map (x => (getPost(x), x))
+
+2) x => line = p._2.apply(line1, headerPosMap(p._1))
+
+3) val marketDataRVO: CodeListRVO = codeList.getAllValues
 
 
           val listOfNames = marketDataRVO.getFieldNames
@@ -44,7 +48,7 @@ val marketDataRVO: CodeListRVO = codeList.getAllValues
           processedCodeListNames += codeListName
         }
 
-
+4) What is lazy evaluation?
 
 ### Hierarchy
 http://www.scala-lang.org/old/sites/default/files/images/classhierarchy.img_assist_custom.png
@@ -189,14 +193,6 @@ rootElement.listOfObjects.foreach(obj => generatedList += obj.getSomeMap().toMap
 
 
 
-## Homework2
-
-## Homework3
-
-## Homework4
-
-## Homework5
-
-## Homework6
-
-## Homework7
+## Links
+Scala for Machine Learning
+Programming in Scala
