@@ -1,3 +1,6 @@
+SourceTree
+git branch
+
 ## Search for author
 git log -3 folderPathFromSrc/filename.ext
 
