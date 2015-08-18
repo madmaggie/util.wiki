@@ -24,6 +24,8 @@ http://stackoverflow.com/questions/24380807/replace-any-string-of-over-8-charact
 
 
 ### Linux
-ls -lhS
+ls -lhS          -> sort by file size, or can be used to display size for given filename
 
--S     sort by file size
+find *pattern*   -> show filenames with the given pattern
+                 -> search recursivly in path
+http://stackoverflow.com/questions/5914370/list-file-names-based-on-a-filename-pattern-and-file-content-grep
