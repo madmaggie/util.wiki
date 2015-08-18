@@ -189,3 +189,5 @@ Restrict access to your SSH keys (e.g. chmod 600 /home/doej/.ssh/id_rsa.pub and 
 https://www.playframework.com/documentation/2.3.4/WorkingWithGit
 
 http://sethrobertson.github.io/GitFixUm/fixup.html#discard_all_unpushed
+
+https://cbx33.github.io/gitt/chap6-1.html
