@@ -1,5 +1,6 @@
 ### Named Paramethers
 http://docs.scala-lang.org/tutorials/tour/named-parameters.html
+http://docs.scala-lang.org/tutorials/tour/default-parameter-values.html
 
 ### Immutable list optimisation
 sequence.map {
