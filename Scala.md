@@ -1,3 +1,6 @@
+### Named Paramethers
+http://docs.scala-lang.org/tutorials/tour/named-parameters.html
+
 ### Immutable list optimisation
 sequence.map {
       tuple => {
