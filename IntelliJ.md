@@ -1,6 +1,6 @@
-### Language setup
+# Setup
 
-## SCala
+## Scala
 - Scala compiler server error
 	- Idea settings
 		-> Languages - Scala compile server
@@ -16,20 +16,20 @@
 
 
 
-## Customize
+# Customize
 
 Project Settings - Code Style - Wrapping and Braces - Keep when reformatting 
 			-> Line breaks 
 			-> wrap if long pt linii lungi
 
-### Debug
+# Debug
 Double dot
 
  •Exception watch
 
  •Field has a certain value 
 
-### Shortcuts
+# Shortcuts
 - Shift + F6: Refactoring
 
 - ALT + F7 : Find usages
@@ -50,8 +50,6 @@ Double dot
 
 - sout + tab => System.out.println();
 
-### Plugins
-
-
+# Plugins
 
 - Findbugs
