@@ -157,15 +157,33 @@ The 2 commits marked with s will be squashed.
 
 Comment at (*) is the comment for the entire rebase.
 
-## Setup
+### Setup
 
-SourceTree
+## Security
 
 Follow the instructions from https://help.github.com/articles/generating-ssh-keys/ to create/configure private/public key.
 
 
 Copy the private/public keys to the folder .ssh located in the subfolder home of your cygwin installation (e.g. /home/doej/.ssh where /home could be located on disk on C:\UBS\DEV\cygwin\home)
-Restrict access to your SSH keys (e.g. chmod 600 /home/doej/.ssh/id_rsa.pub and chmod 600 /home/doej/.ssh/id_rsa - replace doej with your username, e.g. braunc)
+Restrict access to your SSH keys (e.g. chmod 600 /home/doej/.ssh/id_rsa.pub and chmod 600 /home/doej/.ssh/id_rsa - replace doej with your username)
+
+## GitFlow
+
+use SourceTree
+
+
+## Checkstyle
+
+Copy the file checkstyle\pre-commit to the .git\hooks folder
+
+From the command line setup git variables using the following commands 
+Pay attention at the files separator, all of them should be UNIX style :
+
+git config --add checkstyle.jar <-location of jar-> 
+(ex: checkstyle.jar should point to checkstyle-5.7-all.jar)
+
+git config --add checkstyle.checkfile <-location of checkfile-> 
+(should point to YourPrjCheckstyle.xml)
 
 
 ### Links
