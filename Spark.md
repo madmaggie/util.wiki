@@ -1,31 +1,3 @@
-# Example
-
-//(@BeanProperty var myTextFile: String) {` 
-
-//  private static com.util.SimpleApp app = new com.util.SimpleApp("C:\\UBS\\Dev\\Tools\\Spark\\README.md");
-
-# Links
-
-http://www.hackandpaint.net/2014/06/spark-streaming-hello-world-in-intellij.html
-
-https://whatiscomingtomyhead.wordpress.com/2011/10/31/scala-maven-pom-example/
-http://stackoverflow.com/questions/13123714/scala-spring-value-in-constructor-body
-http://chariotsolutions.com/blog/post/converting-java-spring-to-scala/
-https://www.safaribooksonline.com/library/view/learning-spark/9781449359034/ch04.html
-http://comments.gmane.org/gmane.comp.lang.scala.spark.user/229
-http://stackoverflow.com/questions/26351382/how-to-convert-scala-rdd-to-map
-http://refcardz.dzone.com/refcardz/apache-spark
-	
-http://nexus.burn.ubs.net/nexus/#view-repositories
-http://repo.spring.io/libs-milestone/org/springframework/scala/spring-scala/1.0.0.M2/
-
-
-### Questions
-       - How to handle the data inside an RDD?
-		-> structure of an RDD
-		-> Nu stiu sa ajung la datele din RDD-ul de Java, RDD-ul avand sigur date
-	- What are lambda expressions?
-
 ### Reading
 	Map Reduce
 		Map Reduce is a software framework:
@@ -46,3 +18,25 @@ http://repo.spring.io/libs-milestone/org/springframework/scala/spring-scala/1.0.
 	Traits
 		They are similar to Java Interfaces, only Scala allows trats to be partially implemented.
 		Used to define object types by specifing the signature of the supported methods.
+
+
+### Example
+
+//(@BeanProperty var myTextFile: String) {` 
+
+//  private static com.util.SimpleApp app = new com.util.SimpleApp("C:\\UBS\\Dev\\Tools\\Spark\\README.md");
+
+# Links
+
+http://www.hackandpaint.net/2014/06/spark-streaming-hello-world-in-intellij.html
+
+https://whatiscomingtomyhead.wordpress.com/2011/10/31/scala-maven-pom-example/
+http://stackoverflow.com/questions/13123714/scala-spring-value-in-constructor-body
+http://chariotsolutions.com/blog/post/converting-java-spring-to-scala/
+https://www.safaribooksonline.com/library/view/learning-spark/9781449359034/ch04.html
+http://comments.gmane.org/gmane.comp.lang.scala.spark.user/229
+http://stackoverflow.com/questions/26351382/how-to-convert-scala-rdd-to-map
+http://refcardz.dzone.com/refcardz/apache-spark
+	
+http://nexus.burn.ubs.net/nexus/#view-repositories
+http://repo.spring.io/libs-milestone/org/springframework/scala/spring-scala/1.0.0.M2/
