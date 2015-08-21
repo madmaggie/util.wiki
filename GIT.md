@@ -1,6 +1,3 @@
-SourceTree
-git branch
-
 ## Search for author
 git log -3 folderPathFromSrc/filename.ext
 
@@ -160,25 +157,9 @@ The 2 commits marked with s will be squashed.
 
 Comment at (*) is the comment for the entire rebase.
 
-### GitFlow install
+## Setup
 
-Install Cygwin (see bellow)
-
-Issue the command ./gitflow/contrib/gitflow-installer.sh (if the command fails with an error message containing \r run dos2unix.exe ./gitflow/contrib/gitflow-installer.sh and try again)
-
-
-Test gitflow by executing the command: git flow init. Gitflow should start a cli wizard to configure the name of the main branches in the repo. In case you get the error "$'\r': command not found" when running git flow init, you should run dos2unix.exe * on all files in bd-devtools/gitflow, then run ./gitflow/contrib/gitflow-installer.sh again. Now git flow init shoud work.
-
-### Cygwin Setup
-
-Make sure to select the openssh package to be able to clone git repositories using SSH, git, git-gui, gitk, util-linux and curl for working with git flow; select xinit as well since it's required by gitk and git gui
-
-
-Configure X Server by running these commands: echo "export DISPLAY=:0.0" >>~/.profile (sets the DISPLAY environment variable and saves it in the user profile), echo "startxwin >/dev/null 2>&1 &" >>~/.profile (starts the X server and saves the command in the user profile) and touch ~/.startxwinrc (prevents a separate window from spawning)
-
-
-Rebase cygwin's DLLs: close all cygwin processes, run ash.exe (e.g. C:\UBS\DEV\cygwin\bin\ash.exe), execute the command /usr/bin/rebaseall -v; this step is required to solve forking issues
-
+SourceTree
 
 Follow the instructions from https://help.github.com/articles/generating-ssh-keys/ to create/configure private/public key.
 
