@@ -1,3 +1,5 @@
+# Commands
+
 ## Search for author
 git log -3 folderPathFromSrc/filename.ext
 
@@ -157,7 +159,7 @@ The 2 commits marked with s will be squashed.
 
 Comment at (*) is the comment for the entire rebase.
 
-### Setup
+# Setup
 
 ## Security
 
@@ -186,7 +188,7 @@ git config --add checkstyle.checkfile <-location of checkfile->
 (should point to YourPrjCheckstyle.xml)
 
 
-### Links
+# Links
 
 https://www.playframework.com/documentation/2.3.4/WorkingWithGit
 
