@@ -1,4 +1,4 @@
-### Linux
+# Linux
 
 ## Open/search in file
 
@@ -17,7 +17,7 @@ find *pattern*   -> show filenames with the given pattern
 http://stackoverflow.com/questions/5914370/list-file-names-based-on-a-filename-pattern-and-file-content-grep
 
 
-### Windows
+# Windows
 
 
 
