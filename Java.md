@@ -42,8 +42,6 @@ DigestUtils.md5Hex(data)
 
 - Apache Commons 
 
-Links
-
 `final Options opts = new Options();
         final OptionGroup mutualExclusive = new OptionGroup();
 
@@ -105,6 +103,8 @@ Links
         } finally {
             FaultRepository.getInstance().shutdown();
         }`
+
+### Links
 
 * http://commons.apache.org/
 * http://stackoverflow.com/questions/11741625/apache-commons-cli-ordering-help-options
