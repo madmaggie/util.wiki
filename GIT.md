@@ -1,80 +1,11 @@
-# Commands
+# Search
 
-## Search for author
+## Author
 git log -3 folderPathFromSrc/filename.ext
 
-## Commit to develop while working on branch
-While working on branch newBranch with files A1:n which are not commited on newBranch you need to modify file B in develop
+# Flow
 
-git stash
-
-git checkout develop
-
-git pull   
-
-modify B class
-
-run tests for B from IDEA and cmd line 
-    - mvn clean package
-    - mvn clean test -Dtest=com.package.for.B
-
-git add src
-
-git commit & git push
-
-git checkout -
-
-git stash pop
-
-## Delete remote branch
-git checkout feature/finishedFeature
-
-git flow feature finish
-
-
-
-## Delete local branch and re-checkout remote branch
-git checkout develop
-   - if you cannot (ex: error your local changes will be overriden by checkout, please commit )
-    git reset --hard
-
-git pull
-
-git branch 
-   - shows all features so you can copy-paste feature/currentFeature
-
-git branch -D feature/currentFeature
-   - says deleted branch feature/currentFeature (it deleted the local copy)
-
-git checkout feature/currentFeature 
-   - checkout remote branch again
-
-git pull
-   - should say "already up to date"
-
-## New Feature
-
-git checkout develop
-
-git flow feature start myFeature
-
-git flow feature publish
-...
-
-git checkout feature/myFeature
-
-git flow feature finish
-
-
-## Renaming files & removing
-
-git status (double click on deleted)
-
-git rm (right click paste) (right click paste)
-   
-   - more then one file per command is accepted
-
-## Rebase
+### Rebase
 
 git checkout develop
 
@@ -99,6 +30,14 @@ git commit --amend -m "New Comment"
 
 git push --force origin feature/myFeature
 
+### Renaming files & removing
+
+git status (double click on deleted)
+
+git rm (right click paste) (right click paste)
+   
+   - more then one file per command is accepted
+
 ### Unstaged commits
 
 Assumption: You made changes to the your branch, you didn't comit these changes. Also changes have been made to develop, and you want your comit to your branch to contain your changes and the changes from develop.
@@ -111,21 +50,47 @@ Assumption: You made changes to the your branch, you didn't comit these changes.
 
 4) pop your changes from the stash
 
-## Stash
-
-Instead of commiting:
-
-git checkout feature/myFeature
+### Commit to develop while working on branch
+While working on branch newBranch with files A1:n which are not commited on newBranch you need to modify file B in develop
 
 git stash
 
-git checkout something
+git checkout develop
+
+git pull   
+
+modify B class
+
+run tests for B from IDEA and cmd line 
+    - mvn clean package
+    - mvn clean test -Dtest=com.package.for.B
+
+git add src
+
+git commit & git push
+
+git checkout -
 
 git stash pop
 
+### Delete local branch and re-checkout remote branch
+git checkout develop
+   - if you cannot (ex: error your local changes will be overriden by checkout, please commit )
+    git reset --hard
 
-## Remove the last comit
-git reset --hard HEAD^
+git pull
+
+git branch 
+   - shows all features so you can copy-paste feature/currentFeature
+
+git branch -D feature/currentFeature
+   - says deleted branch feature/currentFeature (it deleted the local copy)
+
+git checkout feature/currentFeature 
+   - checkout remote branch again
+
+git pull
+   - should say "already up to date"
 
 ## Cherry Pick
 
@@ -159,9 +124,48 @@ The 2 commits marked with s will be squashed.
 
 Comment at (*) is the comment for the entire rebase.
 
+
+# Commands
+
+### Delete remote branch
+git checkout feature/finishedFeature
+
+git flow feature finish
+
+### New Feature
+
+git checkout develop
+
+git flow feature start myFeature
+
+git flow feature publish
+...
+
+git checkout feature/myFeature
+
+git flow feature finish
+
+
+### Stash
+
+Instead of commiting:
+
+git checkout feature/myFeature
+
+git stash
+
+git checkout something
+
+git stash pop
+
+## Remove the last comit
+git reset --hard HEAD^
+
+
+
 # Setup
 
-## Security
+### Security
 
 Follow the instructions from https://help.github.com/articles/generating-ssh-keys/ to create/configure private/public key.
 
@@ -169,12 +173,12 @@ Follow the instructions from https://help.github.com/articles/generating-ssh-key
 Copy the private/public keys to the folder .ssh located in the subfolder home of your cygwin installation (e.g. /home/doej/.ssh where /home could be located on disk on C:\UBS\DEV\cygwin\home)
 Restrict access to your SSH keys (e.g. chmod 600 /home/doej/.ssh/id_rsa.pub and chmod 600 /home/doej/.ssh/id_rsa - replace doej with your username)
 
-## GitFlow
+### GitFlow
 
 use SourceTree
 
 
-## Checkstyle
+### Checkstyle
 
 Copy the file checkstyle\pre-commit to the .git\hooks folder
 
