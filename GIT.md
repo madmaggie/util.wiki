@@ -92,7 +92,7 @@ git checkout feature/currentFeature
 git pull
    - should say "already up to date"
 
-## Cherry Pick
+### Cherry Pick
 
 git checkout feature/myFeature
 
@@ -103,7 +103,7 @@ git checkout feature/myNewFeature
 git cherry-pick 5964eb8
 
 
-## Sqash commits
+### Sqash commits
 
 I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
 
