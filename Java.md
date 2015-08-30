@@ -1,14 +1,14 @@
-### Threads
+# Threads
 http://www.programcreek.com/2011/12/monitors-java-synchronization-mechanism/
 
-### Converting to Json
+# Json
 `for (Map.Entry<String, List<Object>> entry : contents.entrySet()) {`
             `List<Object> values = entry.getValue();`
             `String json = Boon.toPrettyJson(values);`
 
-### File Handling
+# IO
 
-- Output large collection to file
+### Output large collection to file
 
 `	public void printObjects(List<ObjType> myObjTypeList) throws IOException{
 
@@ -38,9 +38,9 @@ http://www.programcreek.com/2011/12/monitors-java-synchronization-mechanism/
 
 DigestUtils.md5Hex(data)
 
-### CLI Handling
+# CLI Handling
 
-- Apache Commons 
+### Apache Commons 
 
 `final Options opts = new Options();
         final OptionGroup mutualExclusive = new OptionGroup();
@@ -104,7 +104,17 @@ DigestUtils.md5Hex(data)
             FaultRepository.getInstance().shutdown();
         }`
 
-### Links
+# Immutable
+
+### Cum transform o clasa intr-o clasa immutable
+
+### De ce folosim imutable
+
+De ce sunt string-urile in java immutable? 
+
+people.csail.mit.edu/fred/immutator.pdf
+
+# Links
 
 * http://commons.apache.org/
 * http://stackoverflow.com/questions/11741625/apache-commons-cli-ordering-help-options
