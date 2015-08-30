@@ -104,15 +104,6 @@ DigestUtils.md5Hex(data)
             FaultRepository.getInstance().shutdown();
         }`
 
-# Immutable
-
-### Cum transform o clasa intr-o clasa immutable
-
-### De ce folosim imutable
-
-De ce sunt string-urile in java immutable? 
-
-people.csail.mit.edu/fred/immutator.pdf
 
 # Links
 
