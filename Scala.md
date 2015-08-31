@@ -198,5 +198,8 @@ rootElement.listOfObjects.foreach(obj => generatedList += obj.getSomeMap().toMap
 
 
 ## Links
-Scala for Machine Learning
-Programming in Scala
+- Functional Thinking (Neal Ford)
+
+- Scala for Machine Learning
+
+- Programming in Scala
