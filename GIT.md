@@ -73,6 +73,8 @@ git checkout -
 
 git stash pop
 
+http://genomewiki.ucsc.edu/index.php/Working_with_branches_in_Git
+
 ### Delete local branch and re-checkout remote branch
 git checkout develop
    - if you cannot (ex: error your local changes will be overriden by checkout, please commit )
@@ -158,10 +160,18 @@ git checkout something
 
 git stash pop
 
+https://git-scm.com/book/no-nb/v1/Git-Tools-Stashing
+
+http://stackoverflow.com/questions/20409853/git-stash-and-apply
+
 ## Remove the last comit
 git reset --hard HEAD^
 
+http://stackoverflow.com/questions/9301782/need-to-reset-git-branch-to-origin-version
 
+http://stackoverflow.com/questions/1443210/updating-a-local-repository-with-changes-from-a-github-repository
+
+http://apache-spark-user-list.1001560.n3.nabble.com/android-spark-streaming-td15661.html
 
 # Setup
 
