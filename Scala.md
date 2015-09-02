@@ -200,6 +200,8 @@ rootElement.listOfObjects.foreach(obj => generatedList += obj.getSomeMap().toMap
 ## Links
 - Functional Thinking (Neal Ford)
 
+- http://docs.scala-lang.org/tutorials/tour/abstract-types.html
+
 - Scala for Machine Learning
 
 - Programming in Scala
