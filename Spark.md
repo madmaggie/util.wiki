@@ -27,6 +27,15 @@
 //  private static com.util.SimpleApp app = new com.util.SimpleApp("C:\\UBS\\Dev\\Tools\\Spark\\README.md");
 
 # Links
+http://www.apache.org/dist/spark/spark-1.3.0/
+
+https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.tree.configuration.FeatureType$
+
+https://spark.apache.org/docs/latest/sql-programming-guide.html
+
+http://www.academy-cube.com/become-a-big-data-specialist-with-academy-cube/?gclid=CNjrttqxqsUCFcISwwod0aEAKQ
+
+http://siliconangle.com/blog/2014/06/30/4-use-cases-for-spark-transforming-large-scale-data-analysis-bigdatasv/
 
 http://www.hackandpaint.net/2014/06/spark-streaming-hello-world-in-intellij.html
 
