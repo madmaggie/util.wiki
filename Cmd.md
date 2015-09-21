@@ -1,6 +1,29 @@
 # Linux
 
+## Test connection
+
+scp  puttyUser@puttyAddr:/path . (to see if a script can access a file)
+
+
+## Copy Files
+
+Locally or to shared folder
+
+cp source ~ (dest = user home)
+
+cp -avr /tmp/conf/ /tmp/backup  (destination inside source)
+
+Remote machine
+
+scp -r userLoginPutty@machineName_putty:/path
+	
+## Delete folder 	
+
+rm -rf folder (including containing files)
+
 ## Open/search in file
+
+cat fileName
 
 https://access.redhat.com/documentation/en-US/Red_Hat_Enterprise_Linux/4/html/Step_by_Step_Guide/s1-viewingtext-terminal.html
 
