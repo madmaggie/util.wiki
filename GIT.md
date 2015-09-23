@@ -3,7 +3,21 @@
 ## Author
 git log -3 folderPathFromSrc/filename.ext
 
-# Flow
+# Normal Flow
+
+### New Feature
+
+git checkout develop
+
+git flow feature start myFeature
+
+git flow feature publish
+...
+
+git checkout feature/myFeature
+
+git flow feature finish
+
 
 ### Rebase
 
@@ -20,6 +34,48 @@ git rebase develop
    - git rebase --continue 
 
 git push --force origin feature/myFeature
+
+### Squash
+
+Idea:
+ 
+  - right click prj root
+
+  - git -> show history
+
+  - pick last commit
+
+  - count up to last commit including the last commit => x commits
+
+A. Rebase interactiv
+
+git rebase -i HEAD~x
+
+pick one commit 
+s all the rest
+
+git push -f origin feature/myFeature
+
+B. Sqash x commits from n
+
+I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
+
+* git rebase -i HEAD~4
+* inside file edit mark the commits as follows:
+
+(*)
+
+pick ...
+
+pick ...
+
+s    ...
+
+s    ... 
+
+The 2 commits marked with s will be squashed.
+
+Comment at (*) is the comment for the entire rebase.
 
 ### Pull requests
 
@@ -105,48 +161,12 @@ git checkout feature/myNewFeature
 git cherry-pick 5964eb8
 
 
-### Sqash commits
-
-I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
-
-* git rebase -i HEAD~4
-* inside file edit mark the commits as follows:
-
-(*)
-
-pick ...
-
-pick ...
-
-s    ...
-
-s    ... 
-
-The 2 commits marked with s will be squashed.
-
-Comment at (*) is the comment for the entire rebase.
-
-
 # Commands
 
 ### Delete remote branch
 git checkout feature/finishedFeature
 
 git flow feature finish
-
-### New Feature
-
-git checkout develop
-
-git flow feature start myFeature
-
-git flow feature publish
-...
-
-git checkout feature/myFeature
-
-git flow feature finish
-
 
 ### Stash
 
