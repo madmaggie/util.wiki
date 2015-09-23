@@ -1,3 +1,14 @@
+
+### 2DO
+
+if (lines.length > 1) {
+    lines.foreach(line => println(line.line.mkString("\t")))
+    println()
+  }
+
+
+
+
 ### Named Paramethers
 http://docs.scala-lang.org/tutorials/tour/named-parameters.html
 http://docs.scala-lang.org/tutorials/tour/default-parameter-values.html
