@@ -37,7 +37,7 @@ git push --force origin feature/myFeature
 
 ### Squash
 
-Idea:
+**Idea**:
  
   - right click prj root
 
@@ -47,7 +47,7 @@ Idea:
 
   - count up to last commit including the last commit => x commits
 
-A. Rebase interactiv
+**A. Rebase interactiv**
 
 git rebase -i HEAD~x
 
@@ -56,7 +56,7 @@ s all the rest
 
 git push -f origin feature/myFeature
 
-B. Sqash x commits from n
+**B. Sqash x commits from n**
 
 I have 4 commits in one branch. I want 2 of them to appear as 1 commit when I send a PR for the branch.
 
