@@ -224,7 +224,8 @@ git config --add checkstyle.checkfile <-location of checkfile->
 
 # Links
 
-https://www.playframework.com/documentation/2.3.4/WorkingWithGit
+- Version Control with Git, 2nd Edition
+  https://www.playframework.com/documentation/2.3.4/WorkingWithGit
 
 http://sethrobertson.github.io/GitFixUm/fixup.html#discard_all_unpushed
 
