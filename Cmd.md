@@ -1,5 +1,9 @@
 # Linux
 
+## Show System prop
+
+df -h
+
 ## Rename folder
 
 mv /home/user/oldname /home/user/newname
