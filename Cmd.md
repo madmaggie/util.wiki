@@ -1,5 +1,9 @@
 # Linux
 
+## Rename folder
+
+mv /home/user/oldname /home/user/newname
+
 ## Test connection
 
 scp  puttyUser@puttyAddr:/path . (to see if a script can access a file)
