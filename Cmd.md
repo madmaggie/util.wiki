@@ -41,6 +41,8 @@ https://github.com/dimitar9/apache_spark_answers/blob/master/lab2.py
 grep -rIl "pattern/name" src
 
 ## Show folder contents
+ll -lrt          -> sort by file date
+
 ls -lhS          -> sort by file size, or can be used to display size for given filename
 
 find *pattern*   -> show filenames with the given pattern
