@@ -27,6 +27,13 @@
 //  private static com.util.SimpleApp app = new com.util.SimpleApp("C:\\UBS\\Dev\\Tools\\Spark\\README.md");
 
 # Links
+https://spark.apache.org/docs/1.2.1/spark-standalone.html
+http://blog.cloudera.com/blog/2014/05/apache-spark-resource-management-and-yarn-app-models/
+http://spark.apache.org/docs/latest/cluster-overview.html
+http://spark.apache.org/docs/latest/submitting-applications.html
+http://stackoverflow.com/questions/24696777/what-is-the-relationship-between-workers-worker-instances-and-executors
+http://stackoverflow.com/questions/29906686/failed-to-bind-to-spark-master-using-a-remote-cluster-with-two-workers
+
 http://www.apache.org/dist/spark/spark-1.3.0/
 
 https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.tree.configuration.FeatureType$
