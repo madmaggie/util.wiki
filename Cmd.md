@@ -29,6 +29,8 @@ scp -r userLoginPutty@machineName_putty:/path
 
 rm -rf folder (including containing files)
 
+rm -rf * (tre sa fim pozitionati in folderul pe care vrem sa il stergem)
+
 ## Open/search in file
 
 cat fileName
