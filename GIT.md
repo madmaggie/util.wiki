@@ -5,6 +5,13 @@ git log -3 folderPathFromSrc/filename.ext
 
 # Normal Flow
 
+### New Branch
+$ git checkout -b [name_of_your_new_branch]
+
+$ git push origin [name_of_your_new_branch]
+
+see Links/Kunena
+
 ### New Feature
 
 git checkout develop
@@ -18,6 +25,15 @@ git checkout feature/myFeature
 
 git flow feature finish
 
+### Merge
+
+git checkout master
+
+git pull
+
+git merge myBranch
+
+git push
 
 ### Rebase
 
@@ -223,6 +239,8 @@ git config --add checkstyle.checkfile <-location of checkfile->
 
 
 # Links
+
+https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
 
 - Version Control with Git, 2nd Edition
   https://www.playframework.com/documentation/2.3.4/WorkingWithGit
