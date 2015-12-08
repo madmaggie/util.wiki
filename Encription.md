@@ -1,4 +1,10 @@
 
+<dependency>
+            <groupId>org.jasypt</groupId>
+            <artifactId>jasypt-spring3</artifactId>
+            <version>1.9.0</version>
+        </dependency>
+
 
 http://stackoverflow.com/questions/3423135/how-to-use-encrypted-password-in-apache-basicdatasource?answertab=votes#tab-top
 
