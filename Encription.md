@@ -1,4 +1,6 @@
 
+https://wiki.jasig.org/display/CASUM/HOWTO+Use+Jasypt+to+encrypt+passwords+in+configuration+files
+
 <dependency>
             <groupId>org.jasypt</groupId>
             <artifactId>jasypt-spring3</artifactId>
