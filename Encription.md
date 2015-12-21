@@ -1,3 +1,25 @@
+
+http://stackoverflow.com/questions/21786780/how-to-read-value-from-bean-in-applicationcontext-xml
+
+<bean id="configurationEncryptor" class="org.jasypt.encryption.pbe.config.SimpleStringPBEConfig" >
+        <property name="algorithm" value="PBEWithMD5AndDES"/>
+        <!--<property name="password" value ="${stout.master.key}"/>-->
+        <property name="password" value =reader./>
+    </bean>
+
+    <bean id="encryptor" class="org.jasypt.encryption.pbe.StandardPBEStringEncryptor">
+        <property name="config" ref="configurationEncryptor" />
+    </bean>
+
+    <bean id="propertyPlaceholderConfigurer" class="org.jasypt.spring3.properties.EncryptablePropertyPlaceholderConfigurer">
+        <constructor-arg ref="encryptor" />
+        <property name="location">
+            <value>file:///${stdOut.home.folder}/stdout-launcher/config/orca.properties</value>
+        </property>
+    </bean>
+
+
+
 test:
 
 <bean id="environmentVariablesConfiguration"  class="org.jasypt.encryption.pbe.config.EnvironmentStringPBEConfig">
