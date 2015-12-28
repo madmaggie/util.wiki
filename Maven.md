@@ -1,4 +1,7 @@
 
+[Q] Ce face comanda mvn clean install?
+		Ce inseamna ca se creaza o noua distributie?
+			- se executa goal-ul de mvn si se impacheteaza distributia intr-un jar
 ### Packaging
 From project root folder
 * mvn clean compile
