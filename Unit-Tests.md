@@ -1,3 +1,34 @@
+### Spy
+
+//        val test = spy(new GenerationInit)
+//
+//        Mockito.when(test.initBroadcastVariable(
+//          org.mockito.Matchers.eq(tuple._2.jobName),
+//          org.mockito.Matchers.eq("1"),
+//          org.mockito.Matchers.eq(FeedType.Position),
+//          org.mockito.Matchers.eq(None), org.mockito.Matchers.eq(None))).getMock
+
+
+
+//        .initBroadcastVariable(
+            //              jobName = tuple._2.jobName, taskID = "1", feedType = FeedType.Position, outputDir = Some(tuple._2.stdOutOutputFolder),
+            //              configLocation = Some("src/test")
+            //          ))](
+//            BroadcastVariableInitTest.initBroadcastVariable(
+//                            jobName = tuple._2.jobName, taskID = "1", feedType = FeedType.Position, outputDir = Some(tuple._2.stdOutOutputFolder),
+//                            configLocation = Some("src/test")
+//                       ))
+
+
+
+//        BroadcastVariableInitTest.initBroadcastVariable(
+//              jobName = tuple._2.jobName, taskID = "1", feedType = FeedType.Position, outputDir = Some(tuple._2.stdOutOutputFolder),
+//              configLocation = Some("src/test")
+//          ))
+
+
+
+
 ### Temporary Folder
 @Rule
   implicit val parquetFolder: TemporaryFolder = new TemporaryFolder()
