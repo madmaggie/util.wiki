@@ -1,3 +1,84 @@
+
+private def aggregateLines(lines: Seq[HydraLine]): Seq[Seq[String]] = {
+    if (lines.length == 1) {
+      Seq(lines.head.line)
+    } else {
+      val multiNameType = getMultiNameType(lines)
+      getSyntethicRow(lines, multiNameType)
+    }
+  }
+
+  // Duplicate line = 2 Positions with the same key have 2 different values for Products column
+  private def isDuplicateLine(lines: Seq[HydraLine]): Boolean = {
+
+    if (lines.size == 1 ) {
+      false
+    } else {
+      if (keyFields.contains(HydraColumn.Products)) {
+        false
+      } else {
+        val products: mutable.HashSet[String] = mutable.HashSet()
+        lines.foreach {
+          line =>
+            products.add(line.line(line.hydraFileHeaderMap.getOrElse(HydraColumn.Products, -1)))
+        }
+        if (lines.size > 1 && products.toList.distinct.length == 1) {
+          true
+        } else {
+          false
+        }
+      }
+    }
+  }
+
+
+private def getGroupingKey(line: HydraLine): String = {
+    val key = new StringBuilder
+    keyFields.foreach { field =>
+      key.append(line.getValueWithValidation(field))
+    }
+    key.toString()
+  }
+
+
+ private def getHydraLines(dataLines: RDD[String], schemaAttributes: Seq[String]): RDD[HydraLine] = {
+    val hydraFileHeaderMap = schemaAttributes.filter(t => HydraColumn.hasValue(t))
+      .map(t => (HydraColumn.withName(t), schemaAttributes.indexOf(t))).toMap
+    dataLines.zipWithIndex().map(line => new HydraLine(mutable.IndexedSeq(line._1.split(FileUtils.FIELD_SEPARATOR):_*),
+      hydraFileHeaderMap, line._2))
+  }
+
+
+ def aggregateData(dataLines: RDD[String], headerLine: String): (RDD[Seq[String]], RDD[Seq[String]], Seq[String]) = {
+    val schemaAttributes = getSchemaAttributes(headerLine)
+    val hydraLines = getHydraLines(dataLines, schemaAttributes)
+    val groupedLinesMap = if (keyFields.isEmpty) {
+      hydraLines.map(x => Iterable(x))
+    } else {
+      hydraLines.map(x => (getGroupingKey(x), x)).groupByKey().values
+    }
+
+    val aggregatedData = groupedLinesMap.flatMap(
+      lines => if (!isDuplicateLine(lines.toSeq)) {
+        aggregateLines(lines.toSeq)
+      } else {
+        Seq()
+      }
+    )
+    val duplicatedData = groupedLinesMap.flatMap(
+      lines => if (isDuplicateLine(lines.toSeq)) {
+        aggregateLines(lines.toSeq)
+      } else {
+        Seq()
+      }
+    )
+    (aggregatedData, duplicatedData, schemaAttributes)
+  }
+
+
+
+
+
 ### Reading
 	Map Reduce
 		Map Reduce is a software framework:
