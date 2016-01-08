@@ -1,4 +1,5 @@
 
+handleDuplicatedPositions(linguaFeed, broadcastVariablesContainer, dataLines, headerLine)
 protected def getDuplicatePositionsSourceData(broadcastVariablesContainer: Broadcast[BroadcastVariablesContainer],
                                                 dataLines: RDD[String],
                                                 headerLine: String) =
