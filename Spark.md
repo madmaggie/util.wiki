@@ -1,4 +1,23 @@
 
+protected def getDuplicatePositionsSourceData(broadcastVariablesContainer: Broadcast[BroadcastVariablesContainer],
+                                                dataLines: RDD[String],
+                                                headerLine: String) =
+    getDataFrameDuplicates(dataLines, headerLine, HydraAggregationForEOB)
+
+
+  protected def handleDuplicatedPositions(linguaFeed: LinguaFeed, broadcastVariablesContainer: Broadcast[BroadcastVariablesContainer],
+                                dataLines: RDD[String], headerLine: String): Unit = {
+
+    val duplicatedPositionsRawData = getDuplicatePositionsSourceData(broadcastVariablesContainer, dataLines, headerLine)
+
+    val duplicatedPositions = transformDuplicatedPositions(linguaFeed, broadcastVariablesContainer, duplicatedPositionsRawData)
+
+    val errorFileWritter: ReportWritter[ReportOutputData] = DefaultLinguaFileWriter
+    ReportOutputData(LinguaFileType.ERROR_FILE_TYPE, duplicatedPositions)
+    val reportOutputData = List(ReportOutputData(LinguaFileType.ERROR_FILE_TYPE, duplicatedPositions))
+    errorFileWritter.writeFileContent(linguaFeed, reportOutputData, broadcastVariablesContainer)
+  }
+
 private def aggregateLines(lines: Seq[HydraLine]): Seq[Seq[String]] = {
     if (lines.length == 1) {
       Seq(lines.head.line)
