@@ -1,4 +1,5 @@
 
+https://community.oracle.com/thread/1527929?start=0&tstart=0
 http://stackoverflow.com/questions/21786780/how-to-read-value-from-bean-in-applicationcontext-xml
 
 <bean id="configurationEncryptor" class="org.jasypt.encryption.pbe.config.SimpleStringPBEConfig" >
