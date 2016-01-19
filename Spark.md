@@ -1,3 +1,4 @@
+https://www.gitbook.com/book/databricks/databricks-spark-knowledge-base/details
 
 handleDuplicatedPositions(linguaFeed, broadcastVariablesContainer, dataLines, headerLine)
 protected def getDuplicatePositionsSourceData(broadcastVariablesContainer: Broadcast[BroadcastVariablesContainer],
