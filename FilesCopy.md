@@ -1,3 +1,8 @@
+
+[Q] Cum initializez niste variabile din Broadcast? Sau e ok sa fac asta?
+     - case class?
+
+
 trait ReportCopy extends FlatFileNameGenerator{
   
 
