@@ -4,6 +4,45 @@
      - ex var: publishingSystem
 
 
+trait ReportCopy extends FileContentInfoProvider {
+
+  protected def copyLinguaFilesToExpirationFolder(outputFolder:String, stdOutJob: StdOutJob) = {
+
+    LinguaFileType.values().foreach {
+      fileType =>
+        val fileNames = getFullFileName(outputFolder, LinguaFileType.valueOf(fileType.getName), stdOutJob)
+        fileNames.foreach {
+          fileContentInfo => copyFileToExpirationFolder(fileContentInfo.getFileName, fileContentInfo.getFilePath)
+        }
+    }
+  }
+
+  private def getFullFileName(outputFolder : String, linguaFileType: LinguaFileType, stdOutJob: StdOutJob) : Seq[FileContentInfo] = {
+    val notificationParameter = new NotificationMessageParameters(stdOutJob.jobConfigEntry, stdOutJob.jobParams, stdOutJob.sourceDate)
+
+    val option: Option[(Int, Seq[FileContentInfo])] = getFilesContent(stdOutJob.jobConfigEntry.outputDirectory,
+      stdOutJob.sourceDate, stdOutJob.jobConfigEntry.inputFilesPattern, notificationParameter.notificationId,
+      stdOutJob.jobConfigEntry.deliveryDir, true, false, false)
+    option.get._2
+  }
+
+
+
+  private def copyFileToExpirationFolder(fileName: String, outputFolder: String): Unit = {
+    val sourceLocation = new File( s"${outputFolder}${File.separator}${fileName}")
+
+    val expirationFolderLocation = ConfigManager.getProperty(ConfigProperties.expirationFolder)
+    val destinationLocation = new File( s"${expirationFolderLocation}${File.separator}${fileName}")
+
+    FileUtils.copyFile(sourceLocation, destinationLocation)
+  }
+}
+
+
+
+
+
+
 trait ReportCopy extends FlatFileNameGenerator{
   
 
