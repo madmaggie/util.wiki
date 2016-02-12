@@ -1,5 +1,16 @@
 # Linux
 
+# Change shell
+
+echo $0
+
+## Source profile
+
+[Q] Ce inseamna "source profile"?
+
+bash
+. fileName
+
 ## Show System prop
 
 df -h
