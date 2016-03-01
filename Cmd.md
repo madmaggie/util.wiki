@@ -8,7 +8,12 @@ echo $0
 
 [Q] Ce inseamna "source profile"?
 
+change shell: 
+
 bash
+
+execute
+
 . fileName
 
 ## Show System prop
