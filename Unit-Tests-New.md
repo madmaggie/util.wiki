@@ -31,6 +31,8 @@
    job => job.feedType should equal("POSITION")
   }
  }
+
+
 2) Mocking an Object (Objects should be used directly only when singletones are required) A good practice is to create a Facade trait for the given object that will be extended by the classed where we need to use the singleton. Then we can apply the strategy from point 1
 
 object SingletonNeeded {
