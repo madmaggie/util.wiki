@@ -1,3 +1,7 @@
+
+existingFileTypes should contain atMostOneOf (0, 8)
+
+
 1) Mocking a trait extended in the class that we want to test
 
  class LauncherConfigManager extends LauncherUtils { }
