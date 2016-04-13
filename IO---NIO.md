@@ -1,5 +1,6 @@
 
-
+private val outFolder = new File("../stdout-main/output_data/LinguaGenerationRunnerTest").toPath
+outFolder.toFile.listFiles().filter(_.isFile).size
 ### Links
 
 https://github.com/lloydmeta/schwatcher
