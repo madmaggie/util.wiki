@@ -63,3 +63,10 @@ As another option we can mock up the given object in the before phase with jmock
     }
   }
 }
+
+tearDown mocked objects with mockUp
+
+
+?
+
+- Before <-> BeforeAll
