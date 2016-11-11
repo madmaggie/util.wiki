@@ -1,3 +1,11 @@
+## Find out which process uses a file
+
+lsof NameOfFile
+
+## Show all files in a folder (including hidden one)
+
+ls -a ?
+
 ## Change shell
 
 echo $0
