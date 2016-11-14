@@ -5,7 +5,7 @@ git log -3 folderPathFromSrc/filename.ext
 
 # Normal Flow
 
-### New Branch
+### New Branch without git flow
 $ git checkout -b [name_of_your_new_branch]
 
 $ git push origin [name_of_your_new_branch]
