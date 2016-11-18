@@ -1,3 +1,7 @@
+## Display first 10 lines of a file
+
+head -10 bar.txt
+
 ## Find out which process uses a file
 
 lsof NameOfFile
