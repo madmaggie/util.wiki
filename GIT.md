@@ -1,3 +1,9 @@
+
+# View
+
+All branches
+git branch -r
+
 # Search
 
 ## Author
