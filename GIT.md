@@ -246,6 +246,10 @@ git config --add checkstyle.checkfile <-location of checkfile->
 
 # Links
 
+
+https://www.baeldung.com/git-move-uncommitted-work-to-new-branch
+
+
 https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
 
 - Version Control with Git, 2nd Edition
